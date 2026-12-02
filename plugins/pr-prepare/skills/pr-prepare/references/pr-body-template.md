@@ -111,4 +111,4 @@ Repeat this block for each relevant scenario:
 
 ## Issue link syntax
 
-Use `Closes #123` only when the selected GitHub or Gitea repository supports the closing keyword and the PR should close that issue in the same repository. Otherwise use `Related to #123` or a full URL. Jira keys do not use repository-host closing syntax; link them when the Jira base URL is known and use the plain key otherwise.
+Use `Closes #123` only when the selected GitHub or Gitea repository supports the closing keyword and the PR should close that issue in the same repository. Otherwise use `Related to #123` or a full URL. Jira keys do not use repository-host closing syntax; link them with the `url` returned by `go-jira view <KEY> --output json` or a Jira browse URL from reliable context, and use the plain key otherwise.
